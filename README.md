@@ -1,5 +1,5 @@
-# google-account-resources
-Google账号使用指南、管理技巧、安全设置以及Google服务资源整理。
+# Google谷歌账号突然登录异常？常见原因及解决方法，一篇讲清楚
+Google账号使用指南、管理技巧、安全设置以及Google服务资源整理。👉 [Google账号资源中心  ](https://haohaomail.cn/)
 # Google账号登录异常解决方法合集
 
 > 整理 Google 账号登录过程中常见的问题、原因分析以及解决方法，帮助用户快速排查账号访问异常。
